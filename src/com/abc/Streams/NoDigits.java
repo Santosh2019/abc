@@ -10,7 +10,5 @@ public class NoDigits {
 
         list.stream().filter(num -> !num.matches(".*[0-9].*"))
                 .forEach(System.out::println);
-
-
     }
 }
